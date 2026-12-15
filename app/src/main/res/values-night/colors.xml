@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Dark fallback palette (used on Android 11 and below) -->
+    <color name="m3_primary">#B2C5FF</color>
+    <color name="m3_on_primary">#002B73</color>
+    <color name="m3_primary_container">#0540A8</color>
+    <color name="m3_on_primary_container">#DAE2FF</color>
+    <color name="m3_secondary">#BFC6DC</color>
+    <color name="m3_on_secondary">#283041</color>
+    <color name="m3_secondary_container">#3E4759</color>
+    <color name="m3_on_secondary_container">#DAE2F9</color>
+    <color name="m3_surface">#121318</color>
+    <color name="m3_on_surface">#E3E2E9</color>
+    <color name="m3_on_surface_variant">#C5C6D0</color>
+    <color name="m3_surface_container_high">#282A2F</color>
+    <color name="m3_outline">#8E9099</color>
+</resources>

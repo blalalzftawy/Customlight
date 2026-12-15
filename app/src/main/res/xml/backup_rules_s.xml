@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Modified for Customlight (unofficial fork of Moonlight Android, GNU GPL v3.0).
+  Original Moonlight Android notices preserved; audit/modification date: 2026-12-14.
+-->
+<data-extraction-rules>
+  <!-- Don't sync preferences because it often contains device-specific data -->
+  <cloud-backup disableIfNoEncryptionCapabilities="true">
+    <exclude domain="sharedpref" path="."/>
+    <exclude domain="file" path="client.crt"/>
+    <exclude domain="file" path="client.key"/>
+  </cloud-backup>
+  <device-transfer>
+    <exclude domain="sharedpref" path="."/>
+    <exclude domain="file" path="client.crt"/>
+    <exclude domain="file" path="client.key"/>
+  </device-transfer>
+</data-extraction-rules>

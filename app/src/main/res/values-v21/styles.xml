@@ -1,0 +1,8 @@
+<!-- Modified for Customlight (unofficial fork of Moonlight Android, GNU GPL v3.0). Original Moonlight Android notices preserved; audit/modification date: 2026-12-14. -->
+<resources>
+    <!-- API 21-22 keep dark system bars because light status bar icons require API 23+ -->
+    <style name="AppBaseTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#1A1B20</item>
+        <item name="android:navigationBarColor">#1A1B20</item>
+    </style>
+</resources>

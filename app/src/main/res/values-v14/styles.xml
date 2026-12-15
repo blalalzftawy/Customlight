@@ -1,0 +1,5 @@
+<!-- Modified for Customlight (unofficial fork of Moonlight Android, GNU GPL v3.0). Original Moonlight Android notices preserved; audit/modification date: 2026-12-14. -->
+<resources>
+    <style name="AppBaseTheme" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+</resources>

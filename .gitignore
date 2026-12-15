@@ -1,0 +1,74 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.idsig
+output.json
+output-metadata.json
+out/
+downloads/
+*.zip
+
+# Files for the dex VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+
+# Signing keys and local secrets (never commit to GitHub)
+*.jks
+*.keystore
+debug.keystore*
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+.env.example
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Windows thumbnail db
+Thumbs.db
+
+# OSX files
+.DS_Store
+
+# Eclipse project files
+.classpath
+.project
+
+# Android Studio / IntelliJ
+.idea
+.gradle
+build/
+*.iml
+
+# Compiled JNI libraries & native build caches
+**/jniLibs
+app/.externalNativeBuild/
+.cxx/
+
+# Prebuilt native dependencies downloaded by Gradle setupDeps
+libs/
+
+# AI Studio & local backup directories
+.aistudio/
+metadata.json
+backups/
+GitHub_Export/
+
+# Inherited upstream Moonlight metadata & templates (not customized for Customlight; keeps .github/workflows/ tracked)
+/fastlane/
+/.github/ISSUE_TEMPLATE/
+/.github/auto-comment.yml
+/.github/no-response.yml
+/.github/stale.yml

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Modified for Customlight (unofficial fork of Moonlight Android, GNU GPL v3.0).
+  Original Moonlight Android notices preserved; audit/modification date: 2026-12-14.
+-->
+<full-backup-content>
+    <!-- Don't sync preferences because it often contains device-specific data -->
+    <exclude domain="sharedpref" path="."/>
+    <!-- Don't back up locally generated pairing certificate and private key -->
+    <exclude domain="file" path="client.crt"/>
+    <exclude domain="file" path="client.key"/>
+</full-backup-content>

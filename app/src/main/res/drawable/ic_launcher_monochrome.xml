@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer wireless arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M41.5,33.5 C48,27.5 60,27.5 66.5,33.5" />
+    <!-- Inner wireless arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M45.5,37.8 C50,33.6 58,33.6 62.5,37.8" />
+    <!-- Display frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:pathData="M34,43 L74,43 C76.8,43 79,45.2 79,48 L79,68 C79,70.8 76.8,73 74,73 L34,73 C31.2,73 29,70.8 29,68 L29,48 C29,45.2 31.2,43 34,43 Z" />
+    <!-- Luminous prism beam -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40 L70,71 L38,71 Z" />
+    <!-- Stand base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,75 L65,75 L68,79 L40,79 Z" />
+</vector>

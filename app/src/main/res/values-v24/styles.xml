@@ -1,0 +1,7 @@
+<!-- Modified for Customlight (unofficial fork of Moonlight Android, GNU GPL v3.0). Original Moonlight Android notices preserved; audit/modification date: 2026-12-14. -->
+<resources>
+    <!-- StreamBaseTheme inherits Theme.Material3.Dark.NoActionBar so keep black background -->
+    <style name="StreamBaseTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
